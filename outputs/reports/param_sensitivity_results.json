@@ -1,0 +1,1089 @@
+{
+ "meta": {
+  "date": "2026-12-03",
+  "dataset": "demo_normal.csv（合成随机游走）",
+  "initial_cash": "100000",
+  "slippage_fixed": "0.0005",
+  "software": "lqrw-p2/1.0",
+  "note": "全部用 run_backtest 现成接口，未改引擎",
+  "elapsed_seconds": 2.2,
+  "total_runs": 63
+ },
+ "ma_grid": [
+  {
+   "params": {
+    "short_window": "3",
+    "long_window": "20"
+   },
+   "run_id": "675794dceec4",
+   "cumulative_return": "-0.04213958313385",
+   "max_drawdown": "0.1802493047077102895996365050",
+   "sharpe_ratio": "-0.2840147476450262111054505707",
+   "trade_count": "15",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "3",
+    "long_window": "30"
+   },
+   "run_id": "5d90ac2cb39c",
+   "cumulative_return": "-0.000939114466225",
+   "max_drawdown": "0.1793396006027842429783620579",
+   "sharpe_ratio": "-0.006775068645738752175279635666",
+   "trade_count": "19",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "3",
+    "long_window": "40"
+   },
+   "run_id": "268cee5023d7",
+   "cumulative_return": "0.0773555895588",
+   "max_drawdown": "0.1245411963319597022339561062",
+   "sharpe_ratio": "0.6022086157775506541485818050",
+   "trade_count": "17",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "3",
+    "long_window": "60"
+   },
+   "run_id": "e80cdc5b9db6",
+   "cumulative_return": "0.075503047452675",
+   "max_drawdown": "0.07215235276234125589147754398",
+   "sharpe_ratio": "0.5808495258148066825814778776",
+   "trade_count": "5",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "3",
+    "long_window": "90"
+   },
+   "run_id": "f98e5ed1d79d",
+   "cumulative_return": "0.00717574313205",
+   "max_drawdown": "0.05366722421764717308955945061",
+   "sharpe_ratio": "0.1220524717569525142529381070",
+   "trade_count": "3",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "3",
+    "long_window": "120"
+   },
+   "run_id": "f4da1e9bb7aa",
+   "cumulative_return": "-0.00107593003165",
+   "max_drawdown": "0.025586016391675",
+   "sharpe_ratio": "-0.03188688920147363111359567665",
+   "trade_count": "3",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "5",
+    "long_window": "20"
+   },
+   "run_id": "336953d3a8d7",
+   "cumulative_return": "-0.03818447274555",
+   "max_drawdown": "0.1837776486363869510490026954",
+   "sharpe_ratio": "-0.2661113562904982943635105426",
+   "trade_count": "13",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "5",
+    "long_window": "30"
+   },
+   "run_id": "c9d8d0b8ded4",
+   "cumulative_return": "-0.071602018626875",
+   "max_drawdown": "0.1994519485436164919116229669",
+   "sharpe_ratio": "-0.5054111050667779944806418355",
+   "trade_count": "13",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "5",
+    "long_window": "40"
+   },
+   "run_id": "b0420ce542f2",
+   "cumulative_return": "0.0308221031113",
+   "max_drawdown": "0.1003210748307956136937368249",
+   "sharpe_ratio": "0.2263504122327173566806853546",
+   "trade_count": "11",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "5",
+    "long_window": "60"
+   },
+   "run_id": "f6626b8fbc6d",
+   "cumulative_return": "0.032369015685425",
+   "max_drawdown": "0.1174809125018385542891671232",
+   "sharpe_ratio": "0.2454503368471627688370640886",
+   "trade_count": "5",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "5",
+    "long_window": "90"
+   },
+   "run_id": "0caaf01e2b4d",
+   "cumulative_return": "-0.013391863365575",
+   "max_drawdown": "0.06008608885300441242623100988",
+   "sharpe_ratio": "-0.2208526778972435094550984184",
+   "trade_count": "3",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "5",
+    "long_window": "120"
+   },
+   "run_id": "17145e0e38f7",
+   "cumulative_return": "0.008515083608325",
+   "max_drawdown": "0.025586016391675",
+   "sharpe_ratio": "0.2534793962771112484837608438",
+   "trade_count": "1",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "8",
+    "long_window": "20"
+   },
+   "run_id": "66ec2e784b7c",
+   "cumulative_return": "-0.07204581212465",
+   "max_drawdown": "0.2252755444668158438047576232",
+   "sharpe_ratio": "-0.4656147556687834097028678956",
+   "trade_count": "13",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "8",
+    "long_window": "30"
+   },
+   "run_id": "e9363ae5c9dc",
+   "cumulative_return": "-0.01867585502205",
+   "max_drawdown": "0.1688019880112384367787395072",
+   "sharpe_ratio": "-0.1285797719371064851038374374",
+   "trade_count": "13",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "8",
+    "long_window": "40"
+   },
+   "run_id": "59a53d5b1205",
+   "cumulative_return": "0.01707829506875",
+   "max_drawdown": "0.1112374505505037678876782983",
+   "sharpe_ratio": "0.1289954280602942064130316649",
+   "trade_count": "13",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "8",
+    "long_window": "60"
+   },
+   "run_id": "bb2fc45b21fc",
+   "cumulative_return": "0.062262864630625",
+   "max_drawdown": "0.1024863611749823455203489783",
+   "sharpe_ratio": "0.4816144440397538655837524719",
+   "trade_count": "5",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "8",
+    "long_window": "90"
+   },
+   "run_id": "afa1ed23563a",
+   "cumulative_return": "-0.015463323979875",
+   "max_drawdown": "0.06009392715248245248726006696",
+   "sharpe_ratio": "-0.2460795353654930957476843350",
+   "trade_count": "3",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "8",
+    "long_window": "120"
+   },
+   "run_id": "1224619ed550",
+   "cumulative_return": "0.008515083608325",
+   "max_drawdown": "0.025586016391675",
+   "sharpe_ratio": "0.2534793962771112484837608438",
+   "trade_count": "1",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "10",
+    "long_window": "20"
+   },
+   "run_id": "528060b4d9ec",
+   "cumulative_return": "-0.0455889376163",
+   "max_drawdown": "0.2282161122102919255102775247",
+   "sharpe_ratio": "-0.2843008934136141212245885564",
+   "trade_count": "17",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "10",
+    "long_window": "30"
+   },
+   "run_id": "8a507dddfc1a",
+   "cumulative_return": "-0.0203672689051",
+   "max_drawdown": "0.1812927211127274905544344784",
+   "sharpe_ratio": "-0.1415656411160172695977938434",
+   "trade_count": "13",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "10",
+    "long_window": "40"
+   },
+   "run_id": "172d20e26c9d",
+   "cumulative_return": "0.0985097131254",
+   "max_drawdown": "0.07166788618969675840523550680",
+   "sharpe_ratio": "0.7336600459955239742152874016",
+   "trade_count": "7",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "10",
+    "long_window": "60"
+   },
+   "run_id": "95b13475b28a",
+   "cumulative_return": "0.0838081527804",
+   "max_drawdown": "0.07175218335233114319871273337",
+   "sharpe_ratio": "0.6663298544058065259488262707",
+   "trade_count": "3",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "10",
+    "long_window": "90"
+   },
+   "run_id": "9b02db0d60f1",
+   "cumulative_return": "-0.02870327368855",
+   "max_drawdown": "0.06770237368855",
+   "sharpe_ratio": "-0.4519162620850381460444585091",
+   "trade_count": "3",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "10",
+    "long_window": "120"
+   },
+   "run_id": "e385ec2240ae",
+   "cumulative_return": "0.0042149992122",
+   "max_drawdown": "0.0297266007878",
+   "sharpe_ratio": "0.1248101280618644854899298660",
+   "trade_count": "1",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "15",
+    "long_window": "20"
+   },
+   "run_id": "09ea8975700b",
+   "cumulative_return": "-0.024632737255375",
+   "max_drawdown": "0.2080309423318910405425236800",
+   "sharpe_ratio": "-0.1574089551815605745773120138",
+   "trade_count": "17",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "15",
+    "long_window": "30"
+   },
+   "run_id": "c52f4848d658",
+   "cumulative_return": "0.0632192643266",
+   "max_drawdown": "0.1369872628986925127555409542",
+   "sharpe_ratio": "0.4534258082941598073549653765",
+   "trade_count": "9",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "15",
+    "long_window": "40"
+   },
+   "run_id": "92dcedfbac3f",
+   "cumulative_return": "0.136886259668725",
+   "max_drawdown": "0.08465969082345470126654080643",
+   "sharpe_ratio": "1.028674030943467833490599851",
+   "trade_count": "5",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "15",
+    "long_window": "60"
+   },
+   "run_id": "6c8530f825ed",
+   "cumulative_return": "0.0817541849841",
+   "max_drawdown": "0.07459360211765728762144050107",
+   "sharpe_ratio": "0.6582759990380866815097158597",
+   "trade_count": "3",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "15",
+    "long_window": "90"
+   },
+   "run_id": "d9cb52d9cce3",
+   "cumulative_return": "0.01820744377335",
+   "max_drawdown": "0.03767975348185904411242312138",
+   "sharpe_ratio": "0.4236833559310695417430989842",
+   "trade_count": "1",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "15",
+    "long_window": "120"
+   },
+   "run_id": "8a3d5574fbe6",
+   "cumulative_return": "0.02864931039",
+   "max_drawdown": "0.00612168961",
+   "sharpe_ratio": "1.083189859351603140537369826",
+   "trade_count": "1",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "20",
+    "long_window": "30"
+   },
+   "run_id": "ae314b6f7525",
+   "cumulative_return": "0.08065579735135",
+   "max_drawdown": "0.08008304565256945208753207183",
+   "sharpe_ratio": "0.6404332090299691645609403491",
+   "trade_count": "11",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "20",
+    "long_window": "40"
+   },
+   "run_id": "5f2e56805c9d",
+   "cumulative_return": "0.112782263048025",
+   "max_drawdown": "0.07174185554232233838635155104",
+   "sharpe_ratio": "0.8609843133764903129987677315",
+   "trade_count": "3",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "20",
+    "long_window": "60"
+   },
+   "run_id": "0ec9c04ae5ac",
+   "cumulative_return": "0.08049754670415",
+   "max_drawdown": "0.07739645941170777816149613916",
+   "sharpe_ratio": "0.6140291387959284626268758016",
+   "trade_count": "3",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "20",
+    "long_window": "90"
+   },
+   "run_id": "c7b1fdbc9d6e",
+   "cumulative_return": "-0.003007520442675",
+   "max_drawdown": "0.03769686086832245106596299908",
+   "sharpe_ratio": "-0.08236398150236624765516428449",
+   "trade_count": "1",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "20",
+    "long_window": "120"
+   },
+   "run_id": "3a7348bf22a4",
+   "cumulative_return": "-0.00078708665925",
+   "max_drawdown": "0.00078708665925",
+   "sharpe_ratio": "-0.9864044182480763063794660326",
+   "trade_count": "1",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  }
+ ],
+ "momentum_grid": [
+  {
+   "params": {
+    "window": "5",
+    "threshold": "0.01"
+   },
+   "run_id": "943dc4be26b1",
+   "cumulative_return": "-0.091889358895525",
+   "max_drawdown": "0.1440289763973874955397630438",
+   "sharpe_ratio": "-0.6690247689305129891763310135",
+   "trade_count": "42",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "5",
+    "threshold": "0.02"
+   },
+   "run_id": "54503b6257c0",
+   "cumulative_return": "-0.089907511757125",
+   "max_drawdown": "0.1519305360927033376376790582",
+   "sharpe_ratio": "-0.7480498763558050944628312692",
+   "trade_count": "34",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "5",
+    "threshold": "0.03"
+   },
+   "run_id": "6238610a9d48",
+   "cumulative_return": "-0.1402092201486",
+   "max_drawdown": "0.1442204142327103851114744311",
+   "sharpe_ratio": "-1.283586884893271067968073114",
+   "trade_count": "28",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "5",
+    "threshold": "0.05"
+   },
+   "run_id": "afc50f7b009c",
+   "cumulative_return": "-0.070454984199475",
+   "max_drawdown": "0.1167584763997892418347035514",
+   "sharpe_ratio": "-0.9772556302090772378743074939",
+   "trade_count": "16",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "10",
+    "threshold": "0.01"
+   },
+   "run_id": "50fb84ef4ac7",
+   "cumulative_return": "-0.0693164295188",
+   "max_drawdown": "0.1593978997223809013867327076",
+   "sharpe_ratio": "-0.4767536038059539727797170147",
+   "trade_count": "31",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "10",
+    "threshold": "0.02"
+   },
+   "run_id": "06e77c7b4d09",
+   "cumulative_return": "-0.069106009031275",
+   "max_drawdown": "0.1492529212446687122611392001",
+   "sharpe_ratio": "-0.5095214602444920654407225563",
+   "trade_count": "27",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "10",
+    "threshold": "0.03"
+   },
+   "run_id": "e045197d5dd8",
+   "cumulative_return": "-0.01910926432435",
+   "max_drawdown": "0.1402299441786943775095157008",
+   "sharpe_ratio": "-0.1507994429339508530740907299",
+   "trade_count": "16",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "10",
+    "threshold": "0.05"
+   },
+   "run_id": "9008a70b1e8d",
+   "cumulative_return": "-0.0575323546776",
+   "max_drawdown": "0.1289796120646894796089351023",
+   "sharpe_ratio": "-0.5461788069935486218876659106",
+   "trade_count": "12",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "15",
+    "threshold": "0.01"
+   },
+   "run_id": "cf4bd8d83ddd",
+   "cumulative_return": "-0.013991269090725",
+   "max_drawdown": "0.1722204730633705936958876455",
+   "sharpe_ratio": "-0.09769669143783527064211059949",
+   "trade_count": "21",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "15",
+    "threshold": "0.02"
+   },
+   "run_id": "beace3ae8648",
+   "cumulative_return": "0.03811819051675",
+   "max_drawdown": "0.1750429783526307991401744810",
+   "sharpe_ratio": "0.2803527066525806855513731927",
+   "trade_count": "19",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "15",
+    "threshold": "0.03"
+   },
+   "run_id": "907e8d443fcb",
+   "cumulative_return": "0.011344983916975",
+   "max_drawdown": "0.1815839825737275491287976834",
+   "sharpe_ratio": "0.08605922025265932305246515162",
+   "trade_count": "15",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "15",
+    "threshold": "0.05"
+   },
+   "run_id": "416570873c07",
+   "cumulative_return": "-0.02487517025665",
+   "max_drawdown": "0.1242709712387294025136816584",
+   "sharpe_ratio": "-0.2517362797475076945503083767",
+   "trade_count": "9",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "20",
+    "threshold": "0.01"
+   },
+   "run_id": "9352d2832d41",
+   "cumulative_return": "0.0385001395786",
+   "max_drawdown": "0.092637409989775",
+   "sharpe_ratio": "0.2852729785352840631739656244",
+   "trade_count": "23",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "20",
+    "threshold": "0.02"
+   },
+   "run_id": "4d7568dad0dd",
+   "cumulative_return": "0.043261934705675",
+   "max_drawdown": "0.1030951486701858078059758724",
+   "sharpe_ratio": "0.3564229332724189995434415988",
+   "trade_count": "9",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "20",
+    "threshold": "0.03"
+   },
+   "run_id": "f7d160518eaa",
+   "cumulative_return": "0.01686794157165",
+   "max_drawdown": "0.1117300794706697528577088281",
+   "sharpe_ratio": "0.1463691248474597157279313950",
+   "trade_count": "9",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "20",
+    "threshold": "0.05"
+   },
+   "run_id": "1ea6e2086338",
+   "cumulative_return": "0.021262512483375",
+   "max_drawdown": "0.06908999554683155759303683199",
+   "sharpe_ratio": "0.2206198725970585168539428370",
+   "trade_count": "5",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "30",
+    "threshold": "0.01"
+   },
+   "run_id": "08e3bfe2785b",
+   "cumulative_return": "-0.0050844793429",
+   "max_drawdown": "0.11492097045335",
+   "sharpe_ratio": "-0.04027681467985660839314955556",
+   "trade_count": "15",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "30",
+    "threshold": "0.02"
+   },
+   "run_id": "d37285e497eb",
+   "cumulative_return": "0.012477593803425",
+   "max_drawdown": "0.11492097045335",
+   "sharpe_ratio": "0.1015639210999766634380790035",
+   "trade_count": "13",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "30",
+    "threshold": "0.03"
+   },
+   "run_id": "25d729d8d511",
+   "cumulative_return": "0.035169624727925",
+   "max_drawdown": "0.07241720347341932564900684448",
+   "sharpe_ratio": "0.3120325628165555508041379570",
+   "trade_count": "7",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "30",
+    "threshold": "0.05"
+   },
+   "run_id": "46b9e39acf68",
+   "cumulative_return": "-0.00269647949475",
+   "max_drawdown": "0.08851060019087955058184711555",
+   "sharpe_ratio": "-0.02562020062796775176444259772",
+   "trade_count": "5",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "40",
+    "threshold": "0.01"
+   },
+   "run_id": "dc5846be7761",
+   "cumulative_return": "-0.0233138984718",
+   "max_drawdown": "0.1195296202741101647932985721",
+   "sharpe_ratio": "-0.1848613700042890819199491946",
+   "trade_count": "9",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "40",
+    "threshold": "0.02"
+   },
+   "run_id": "95aaed369ad6",
+   "cumulative_return": "0.00672722810205",
+   "max_drawdown": "0.09549977433042514726692048405",
+   "sharpe_ratio": "0.05433361418778008565835023318",
+   "trade_count": "9",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "40",
+    "threshold": "0.03"
+   },
+   "run_id": "d8ec287233dc",
+   "cumulative_return": "-0.019448121977725",
+   "max_drawdown": "0.09549842446357208069233227124",
+   "sharpe_ratio": "-0.1590302311490765743614334111",
+   "trade_count": "9",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "window": "40",
+    "threshold": "0.05"
+   },
+   "run_id": "7c9b8eb47835",
+   "cumulative_return": "-0.00537252924365",
+   "max_drawdown": "0.08172332493993015075544779054",
+   "sharpe_ratio": "-0.04774832945901256619701861547",
+   "trade_count": "5",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  }
+ ],
+ "cost_grid": [
+  {
+   "params": {
+    "short_window": "5",
+    "long_window": "20"
+   },
+   "run_id": "b203da689b51",
+   "cumulative_return": "-0.0319186431",
+   "max_drawdown": "0.1796863505952576777059208784",
+   "sharpe_ratio": "-0.2221069233599176767595146911",
+   "trade_count": "13",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0"
+  },
+  {
+   "params": {
+    "short_window": "5",
+    "long_window": "20"
+   },
+   "run_id": "6cf0877c2377",
+   "cumulative_return": "-0.03818447274555",
+   "max_drawdown": "0.1837776486363869510490026954",
+   "sharpe_ratio": "-0.2661113562904982943635105426",
+   "trade_count": "13",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.0005"
+  },
+  {
+   "params": {
+    "short_window": "5",
+    "long_window": "20"
+   },
+   "run_id": "3a0c2ee5017b",
+   "cumulative_return": "-0.0567450316747",
+   "max_drawdown": "0.1959412439848618872528325820",
+   "sharpe_ratio": "-0.3967577648614101394818778198",
+   "trade_count": "13",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.002"
+  },
+  {
+   "params": {
+    "short_window": "5",
+    "long_window": "20"
+   },
+   "run_id": "d5c52cfcae36",
+   "cumulative_return": "-0.149840330439",
+   "max_drawdown": "0.2577093340337374637311799307",
+   "sharpe_ratio": "-1.042648656163280117139427731",
+   "trade_count": "13",
+   "status": {
+    "cum": "ok",
+    "mdd": "ok",
+    "sharpe": "ok"
+   },
+   "commission": "0.01"
+  }
+ ]
+}

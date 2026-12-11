@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# 数据：真实行情与数据库不入库
+# 公开仓只保留 data/fixtures/ 里的合成演示数据
+data/raw/
+data/normalized/
+data/database/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.bak
+*.bak-*
+
+# 运行产物（保留 demos 与已生成的结果，忽略临时文件）
+outputs/**/*.tmp
+outputs/**/*.log
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

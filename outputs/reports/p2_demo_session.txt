@@ -1,0 +1,183 @@
+﻿=== LQRW P2 演示（2026-12-03 11:10:34 · Python 3.13.14 / SQLite 3.53.1）===
+$ python -m quantworkbench.cli init
+数据库已初始化。
+  路径: <项目根>
+  schema 版本: 1
+  表数量: 9
+  已是初始库: True
+  各表行数: {'instruments': 3, 'datasets': 3, 'daily_bars': 466, 'backtest_runs': 0, 'orders_simulated': 0, 'portfolio_snapshots': 0, 'metrics': 0, 'quality_issues': 11}
+
+$ python -m quantworkbench.cli import-csv data/fixtures/demo_normal.csv --source generated --name demo_normal
+{
+  "dry_run": false,
+  "dataset_id": 1,
+  "dataset_name": "demo_normal",
+  "dataset_reused": true,
+  "parsed_rows": 260,
+  "inserted": 0,
+  "skipped_duplicate": 260,
+  "parse_issues": 0,
+  "checksum": "6dc96f0cd191c79e36e11da70097d05a20d768528897e6102144c26a7d67c803",
+  "source_name": "generated",
+  "adjustment_basis": "unknown"
+}
+
+$ python -m quantworkbench.cli list-datasets
+[1] demo_normal  来源=generated  频率=1d  复权=unknown  区间=2025-01-02~2025-12-31  行数=0
+[2] demo_dirty  来源=generated  频率=1d  复权=unknown  区间=2025-03-03~2025-08-15  行数=116
+[3] demo_extreme  来源=generated  频率=1d  复权=unknown  区间=2025-06-02~2025-10-03  行数=90
+
+$ python -m quantworkbench.cli run-backtest buy_hold --dataset-id 1 --commission 0 --slippage 0
+回测完成 run_id=da0704b1a5fb（校验和 a2b3b54702941219…）
+  参数: {}
+  DEMO_A: 成交 1 笔 / 拒绝 0 笔 / 信号作废 0 条 / 期末权益 93754.0300000000
+  指标:
+    cumulative_return        -0.0624597
+    annualized_return        -0.0608240271600958243813924358
+    annualized_volatility    0.2194531453850260318977746468
+    max_drawdown             0.2537363002632398103280435002
+    sharpe_ratio             -0.2771617925702605865793852400
+    win_rate                 [not_computable]
+    trade_count              1
+    turnover_rate            0.004015397001148998028955469925
+    avg_trade_pnl            [not_computable]
+    benchmark_return         -0.0600896860986547085201793722
+    excess_return            -0.0023700139013452914798206278
+
+$ python -m quantworkbench.cli run-backtest buy_hold --dataset-id 1 --commission 0.001 --slippage 0.001
+回测完成 run_id=d827aca63bcb（校验和 636b09e9c09e0841…）
+  参数: {}
+  DEMO_A: 成交 1 笔 / 拒绝 0 笔 / 信号作废 0 条 / 期末权益 93567.1012754900
+  指标:
+    cumulative_return        -0.0643289872451
+    annualized_return        -0.0626460153480673845552893129
+    annualized_volatility    0.2195008668060751039686415445
+    max_drawdown             0.2537318236731044390227679992
+    sharpe_ratio             -0.2854021319351506858418990138
+    win_rate                 [not_computable]
+    trade_count              1
+    turnover_rate            0.004019300092303177565203244508
+    avg_trade_pnl            [not_computable]
+    benchmark_return         -0.0600896860986547085201793722
+    excess_return            -0.0042393011464452914798206278
+
+$ python -m quantworkbench.cli run-backtest momentum --dataset-id 1 --params window=10 threshold=0.02
+回测完成 run_id=7dbf683c064b（校验和 7982cb854a587903…）
+  参数: {"window": "10", "threshold": "0.02"}
+  DEMO_A: 成交 27 笔 / 拒绝 0 笔 / 信号作废 0 条 / 期末权益 93089.3990968725
+  指标:
+    cumulative_return        -0.069106009031275
+    annualized_return        -0.0673026103526564797650085465
+    annualized_volatility    0.1320898443028514655843169637
+    max_drawdown             0.1492529212446687122611392001
+    sharpe_ratio             -0.5095214602444920654407225563
+    win_rate                 0.3076923076923076923076923077
+    trade_count              27
+    turnover_rate            0.1051379110983458329014846422
+    avg_trade_pnl            -525.9475275521153846153846154
+    benchmark_return         -0.0600896860986547085201793722
+    excess_return            -0.0090163229326202914798206278
+
+$ python -m quantworkbench.cli run-backtest moving_average --dataset-id 1 --params short_window=5 long_window=20
+回测完成 run_id=85854b59df8c（校验和 8637115f924a7b1b…）
+  参数: {"short_window": "5", "long_window": "20"}
+  DEMO_A: 成交 13 笔 / 拒绝 0 笔 / 信号作废 0 条 / 期末权益 96181.5527254450
+  指标:
+    cumulative_return        -0.03818447274555
+    annualized_return        -0.0371718864448543581635365602
+    annualized_volatility    0.1396854571071967748964030895
+    max_drawdown             0.1837776486363869510490026954
+    sharpe_ratio             -0.2661113562904982943635105426
+    win_rate                 0.1666666666666666666666666667
+    trade_count              13
+    turnover_rate            0.04990914469291039627367026836
+    avg_trade_pnl            -2461.51994924625
+    benchmark_return         -0.0600896860986547085201793722
+    excess_return            0.0219052133531047085201793722
+
+runs: [('da0704b1a5fb', 'buy_hold', '0E-10', '0E-10'), ('d827aca63bcb', 'buy_hold', '0.0010000000', '0.0010000000'), ('7dbf683c064b', 'momentum', '0.0005000000', '0.0005000000'), ('85854b59df8c', 'moving_average', '0.0005000000', '0.0005000000')]
+python.exe : Traceback (most recent call last):
+所在位置 行:42 字符: 1
++ & $py "$env:TEMP\lqrw_demo2.py" 2>&1 | Out-File $out -Append -Encodin ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\USER\AppData\Local\Temp\lqrw_demo2.py", line 17, in <module>
+    free = [r for r in rows if r[2]=="0" and r[3]=="0" and r[1]=="buy_hold"][0][0]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+runs: [('da0704b1a5fb', 'buy_hold', '0E-10', '0E-10'), ('d827aca63bcb', 'buy_hold', '0.0010000000', '0.0010000000'), ('7dbf683c064b', 'momentum', '0.0005000000', '0.0005000000'), ('85854b59df8c', 'moving_average', '0.0005000000', '0.0005000000')]
+python.exe : Traceback (most recent call last):
+所在位置 行:42 字符: 1
++ & $py "$env:TEMP\lqrw_demo2.py" 2>&1 | Out-File $out -Append -Encodin ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\USER\AppData\Local\Temp\lqrw_demo2.py", line 17, in <module>
+    free = [r for r in rows if r[2]=="0" and r[3]=="0" and r[1]=="buy_hold"][0][0]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+$ python -m quantworkbench.cli show-run da0704b1a5fb
+── 运行记录 ──
+  run_id: da0704b1a5fb
+  strategy_name: buy_hold
+  strategy_version: 1.0
+  dataset_id: 1
+  start_date: 2025-01-02
+  end_date: 2025-12-31
+  initial_cash: 100000.0000000000
+  commission_rate: 0E-10
+  slippage_rate: 0E-10
+  position_limit: 1.0000000000
+  config_json: {"commission_rate": "0", "dataset_checksum": "6dc96f0cd191c79e36e11da70097d05a20d768528897e6102144c26a7d67c803", "dataset_id": 1, "initial_cash": "100000", "params": {}, "position_limit": "1", "signal_rule": "t日收盘生成 → t+1日开盘执行；t+1缺失则作废不虚构", "slippage_rate": "0", "software_version": "lqrw-p2/1.0", "trading_days": 252}
+  created_at: 2026-12-03T03:10:37Z
+  status: completed
+  result_checksum: a2b3b547029412198debe2c5ae168b5a36172eddfe06babfd51e002aec61a322
+── 订单 ──
+  [filled] 2025-01-03 DEMO_A buy 数量=993.000000 参考=100.6100000000 成交=100.6100000000 手续费=0E-10 滑点=0E-10
+── 净值（前 10 + 后 3）──
+  2025-01-02 现金=100000.0000000000 市值=0E-10 总权益=100000.0000000000 持仓=0.000000
+  2025-01-03 现金=94.2700000000 市值=99399.3000000000 总权益=99493.5700000000 持仓=993.000000
+  2025-01-06 现金=94.2700000000 市值=99945.4500000000 总权益=100039.7200000000 持仓=993.000000
+  2025-01-07 现金=94.2700000000 市值=100968.2400000000 总权益=101062.5100000000 持仓=993.000000
+  2025-01-08 现金=94.2700000000 市值=103599.6900000000 总权益=103693.9600000000 持仓=993.000000
+  2025-01-09 现金=94.2700000000 市值=105218.2800000000 总权益=105312.5500000000 持仓=993.000000
+  2025-01-10 现金=94.2700000000 市值=105704.8500000000 总权益=105799.1200000000 持仓=993.000000
+  2025-01-13 现金=94.2700000000 市值=106231.1400000000 总权益=106325.4100000000 持仓=993.000000
+  2025-01-14 现金=94.2700000000 市值=103103.1900000000 总权益=103197.4600000000 持仓=993.000000
+  2025-01-15 现金=94.2700000000 市值=102437.8800000000 总权益=102532.1500000000 持仓=993.000000
+  …
+  2025-12-29 现金=94.2700000000 市值=90492.0900000000 总权益=90586.3600000000 持仓=993.000000
+  2025-12-30 现金=94.2700000000 市值=92567.4600000000 总权益=92661.7300000000 持仓=993.000000
+  2025-12-31 现金=94.2700000000 市值=93659.7600000000 总权益=93754.0300000000 持仓=993.000000
+── 指标 ──
+  cumulative_return        -0.0624597
+  annualized_return        -0.0608240271600958243813924358
+  annualized_volatility    0.2194531453850260318977746468
+  max_drawdown             0.2537363002632398103280435002
+  sharpe_ratio             -0.2771617925702605865793852400
+  win_rate                 [not_computable] 胜率＝盈利卖出笔数/已平仓笔数
+  trade_count              1
+  turnover_rate            0.004015397001148998028955469925
+  avg_trade_pnl            [not_computable] 平均单笔收益＝已平仓盈亏均值
+  benchmark_return         -0.0600896860986547085201793722
+  excess_return            -0.0023700139013452914798206278
+
+$ python -m quantworkbench.cli compare-runs da0704b1a5fb d827aca63bcb
+[da0704b1a5fb] 策略=buy_hold v1.0 数据集=1 区间=2025-01-02~2025-12-31 资金=100000.0000000000 费率=0E-10 滑点=0E-10 仓位=1.0000000000
+[d827aca63bcb] 策略=buy_hold v1.0 数据集=1 区间=2025-01-02~2025-12-31 资金=100000.0000000000 费率=0.0010000000 滑点=0.0010000000 仓位=1.0000000000
+── 指标对比（A vs B）──
+  annualized_return        A=-0.0608240271600958243813924358 B=-0.0626460153480673845552893129
+  annualized_volatility    A=0.2194531453850260318977746468 B=0.2195008668060751039686415445
+  avg_trade_pnl            A=[not_computable]       B=[not_computable]
+  benchmark_return         A=-0.0600896860986547085201793722 B=-0.0600896860986547085201793722
+  cumulative_return        A=-0.0624597             B=-0.0643289872451
+  excess_return            A=-0.0023700139013452914798206278 B=-0.0042393011464452914798206278
+  max_drawdown             A=0.2537363002632398103280435002 B=0.2537318236731044390227679992
+  sharpe_ratio             A=-0.2771617925702605865793852400 B=-0.2854021319351506858418990138
+  trade_count              A=1                      B=1
+  turnover_rate            A=0.004015397001148998028955469925 B=0.004019300092303177565203244508
+  win_rate                 A=[not_computable]       B=[not_computable]
+
